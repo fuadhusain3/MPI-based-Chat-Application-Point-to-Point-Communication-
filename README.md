@@ -13,6 +13,7 @@ The application demonstrates how distributed processes can interact efficiently 
 ### Communication System
 - Point-to-point message passing
 - Real-time message exchange between processes
+- Private messaging between users
 - Direct sender-to-receiver communication
 - Support for multiple participating processes
 
@@ -53,9 +54,7 @@ mpirun -np 2 ./chat
 This project demonstrates:
 
 - Message Passing Interface (MPI)
-- Point-to-Point Communication
 - Distributed Systems Concepts
-- Private messaging between users
 - Parallel Programming
 - Process Synchronization
 - Inter-Process Communication (IPC)
